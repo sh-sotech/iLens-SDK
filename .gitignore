@@ -1,0 +1,51 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build output - anchored to the repository root on purpose. An unanchored `build/` would also
+# hide the nested build folders the sample projects carry (.uvprojx, .ioc, .sln, Makefile).
+# Keep the leading slash.
+/build/
+/dist/
+/out/
+/obj/
+/bin/Debug/
+/bin/Release/
+*.pyc
+__pycache__/
+
+# Object files produced by an integrator build are not deliverables. A delivered SDK, however,
+# sometimes ships prebuilt objects under libs/ or src/, so those folders are re-included below
+# before the rule takes effect.
+*.o
+*.obj
+
+# Delivered material must stay tracked. Order matters in gitignore: a later `!` re-includes what
+# an earlier pattern excluded. If a rule ever swallows a delivered file, add a `!` negation here
+# rather than deleting the rule.
+
+!libs/**
+!src/**
+
+# Secrets - never commit. This block is last on purpose: a credential file stays ignored even
+# when it sits inside a re-included delivery folder.
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_dsa
+*.kdbx
+
+.env
+.env.*
+
+# Delivered binaries stay tracked. If a tracked binary exceeds 50 MB, use Git LFS instead of
+# ignoring it.

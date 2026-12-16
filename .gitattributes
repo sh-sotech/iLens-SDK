@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.bin binary
+*.hex binary
+*.uf2 binary
+*.img binary
+*.elf binary
+*.s19 binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.a binary
+*.lib binary
+*.so binary
+*.dll binary
+*.jar binary
+*.aar binary
+
