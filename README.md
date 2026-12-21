@@ -63,3 +63,13 @@
 **EN** — SOTECH grants the receiving customer the right to use this package to develop, test and ship software that operates the iLens module. Nothing in this package transfers any other right: the material stays confidential, it may not be redistributed, and it may not be used to document or reproduce the module itself.
 
 **中文** — SOTECH 授予接收客户使用本开发包开发、测试并发布与 iLens 模块配套软件的权利；除此之外不授予任何其他权利：资料保持保密，不得再分发，也不得用于复制或反向描述模块本身。
+
+## Repository policies / 仓库政策
+
+- **Contributing / 贡献**: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- **Security reporting / 安全报告**: [`SECURITY.md`](SECURITY.md)
+- **Community conduct / 社区行为**: [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
+
+**EN** — No open-source license is granted by this repository. Unless a separate written agreement is provided, access to the repository does not authorize copying, redistribution or commercial reuse.
+
+**中文** — 本仓库不授予任何开源许可证。除另有书面协议外，访问本仓库不代表授予复制、再分发或商业使用权限。
